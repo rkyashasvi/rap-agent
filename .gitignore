@@ -1,0 +1,10 @@
+
+__pycache__/
+.venv/
+.env
+outputs/
+*.ckpt
+*.pth
+*.onnx
+.DS_Store
+.ipynb_checkpoints/

@@ -1,0 +1,4 @@
+[
+  {"id": "t1", "prompt": "Find the fastest train from Bangalore to Mysore leaving after 10 AM tomorrow and list departure time", "gold": "train"},
+  {"id": "t2", "prompt": "Given a short text, extract key facts about the product and suggest two follow-up questions.", "gold": "extract"}
+]
